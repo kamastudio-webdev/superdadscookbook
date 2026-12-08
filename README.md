@@ -57,6 +57,16 @@ If a page starts showing photos at a new size, add that size to `src/lib/photo-s
 
 Recipes without one of your own photos use a free Unsplash photo as a stand-in: put the full Unsplash address in `image`. Since Dec 7, 2026 the site shows no photo credits. (The site still supports `photoCredit` and `photoCreditUrl` for a credit line under the photo, but no recipe uses them.)
 
+## Cookbook studio look for your photos
+
+Every photo you send gets the same "cookbook studio" treatment before it goes on the site:
+
+```
+python3 scripts/studio-look.py <photo from your phone> public/images/<name>.jpg [--trim 5]
+```
+
+It turns the photo upright, leaves out the phone's hidden data (time, camera, location), balances the colors off the neutral things in the shot and warms them a touch, brightens it, opens up the shadows, lifts dull colors without making carrots neon, sharpens a little and softly darkens the edges. `--trim 5` cuts 5% off each edge when the counter shows around a pan. All the settings are at the top of the script, so changing one changes the look for every photo from then on.
+
 ## Recipe wording
 
 Each recipe is its ingredients and plain steps in our own words, with no outside credit. Don't copy anyone's description, story or tips; write the description and any tips fresh.

@@ -9,7 +9,7 @@ date: 2026-12-08
 tags: [pork, sheet-pan, comfort-food]
 ingredients:
   - 8 pork chops
-  - 5 carrots, peeled and cut into chunks
+  - 5 carrots, peeled and cut into chunks, or baby carrots
   - 1 onion, sliced (a shallot works too)
   - 2 cups chicken bone broth
   - Salt, pepper, garlic powder, onion powder, paprika, Italian seasoning and red chili flakes, to taste
@@ -18,7 +18,7 @@ ingredients:
   - 3 tablespoons cold water
 steps:
   - Heat the oven to 350°F.
-  - Lay the pork chops on a rimmed sheet pan with the carrots and onion around them. Season everything with salt, pepper, garlic powder, onion powder, paprika, Italian seasoning and red chili flakes.
+  - Lay the pork chops on a rimmed sheet pan and scatter the carrots and onion over and around them. Season everything with salt, pepper, garlic powder, onion powder, paprika, Italian seasoning and red chili flakes.
   - Pour in the broth and tuck in the rosemary sprigs.
   - Cover the pan tightly with foil and bake for 1½ hours.
   - Take the pan out and carefully pour the liquid into a separate container. Stir the cornstarch and cold water together until smooth, then stir it into the liquid.
@@ -26,4 +26,7 @@ steps:
   - Serve over rice or mashed potatoes.
 image: https://images.unsplash.com/photo-1432139555190-58524dae6a55
 imageAlt: "A pork chop dinner with vegetables"
+gallery:
+  - src: /images/pork-chops-ready-for-oven.jpg
+    alt: "Ready for the oven: seasoned pork chops on a sheet pan with baby carrots and sliced onion on top"
 ---
