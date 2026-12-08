@@ -10,6 +10,8 @@ Soft, bright and warm, like food shot under big diffused studio lights:
     python3 scripts/studio-look.py <photo from the phone> public/images/<name>.jpg [--trim 3]
 
 --trim cuts that percent off every edge first (handy when the counter shows around a pan).
+--crop L,T,R,B keeps just that box, in percent of the width and height
+         (for example --crop 0,26,88,97 to zoom in on a skillet).
 """
 import sys
 
@@ -28,8 +30,11 @@ CLARITY = 0.18  # local contrast for texture
 VIGNETTE = 0.22  # how dark the corners get (0 = none)
 
 
-def load(path, trim):
+def load(path, trim, crop=None):
     img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    if crop:
+        l, t, r, b = crop
+        img = img.crop((round(img.width * l / 100), round(img.height * t / 100), round(img.width * r / 100), round(img.height * b / 100)))
     if trim:
         dx, dy = round(img.width * trim / 100), round(img.height * trim / 100)
         img = img.crop((dx, dy, img.width - dx, img.height - dy))
@@ -93,7 +98,8 @@ def main():
         sys.exit(__doc__)
     src, dst = args[0], args[1]
     trim = float(args[args.index("--trim") + 1]) if "--trim" in args else 0
-    img = load(src, trim)
+    crop = [float(v) for v in args[args.index("--crop") + 1].split(",")] if "--crop" in args else None
+    img = load(src, trim, crop)
     rgb = np.asarray(img).astype(np.float32) / 255
     rgb = vibrance(tone(levels(balance(rgb))))
     out = finish(Image.fromarray((rgb * 255 + 0.5).astype(np.uint8)))
