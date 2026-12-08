@@ -8,9 +8,6 @@ cookMinutes: 15
 servings: 3 servings
 date: 2026-11-08
 tags: [pasta, seafood, quick, weeknight]
-adaptedFrom:
-  name: Ina Garten, Food Network
-  url: https://www.foodnetwork.com/recipes/ina-garten/linguine-with-shrimp-scampi-recipe3-1916619
 ingredients:
   - Vegetable oil, for the pasta water
   - Kosher salt (1 tablespoon for the pasta water and 1½ teaspoons for the shrimp)
@@ -36,6 +33,4 @@ tips:
   - Shrimp keep cooking after you take the pan off the heat, so pull them as soon as they turn pink.
 image: https://images.unsplash.com/photo-1709096723102-327e4187cc15
 imageAlt: "A white bowl of pasta with shrimp"
-photoCredit: "David Trinks"
-photoCreditUrl: https://unsplash.com/@dtrinksrph
 ---

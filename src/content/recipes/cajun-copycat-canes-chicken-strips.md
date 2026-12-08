@@ -9,9 +9,6 @@ restLabel: Marinate
 servings: 6 servings
 date: 2026-11-07
 tags: [fried, kid-friendly, copycat]
-adaptedFrom:
-  name: Laura Fuentes
-  url: https://www.laurafuentes.com/?p=2361
 ingredients:
   - section: Chicken and marinade
     items:
@@ -51,6 +48,4 @@ tips:
   - Make the sauce first and chill it while the chicken marinates. The flavors blend as it sits.
 image: https://images.unsplash.com/photo-1619019187211-adf2f6119afd
 imageAlt: Crispy fried chicken strips with dipping sauces
-photoCredit: Israel Albornoz
-photoCreditUrl: https://unsplash.com/@israelalbornoz
 ---

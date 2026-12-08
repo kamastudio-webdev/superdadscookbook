@@ -9,9 +9,6 @@ restLabel: Cool
 servings: 6 to 8 servings
 date: 2026-11-08
 tags: [pumpkin, fall, thanksgiving, cake-mix]
-adaptedFrom:
-  name: Paula Deen
-  url: https://pauladeen.com/pumpkin-gooey-butter-cake
 ingredients:
   - section: Crust
     items:
@@ -46,6 +43,4 @@ tips:
   - "Peanut butter version: use chocolate cake mix for the crust, and beat 1 cup creamy peanut butter into the filling instead of the pumpkin."
 image: https://images.unsplash.com/photo-1666181100562-ac5212adaea8
 imageAlt: "Squares of golden cake topped with cream"
-photoCredit: "Keesha's Kitchen"
-photoCreditUrl: https://unsplash.com/@keeshasskitchen
 ---

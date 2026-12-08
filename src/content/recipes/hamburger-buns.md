@@ -39,6 +39,4 @@ tips:
   - A ¼-ounce packet of yeast holds 2¼ teaspoons. Matt uses a little more, 2½ teaspoons.
 image: https://images.unsplash.com/photo-1588861472194-6883d8b5e552
 imageAlt: Homemade sesame seed hamburger buns
-photoCredit: Saile Ilyas
-photoCreditUrl: https://unsplash.com/@saile_ilyas
 ---

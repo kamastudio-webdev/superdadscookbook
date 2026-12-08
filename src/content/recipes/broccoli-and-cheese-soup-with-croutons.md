@@ -7,9 +7,6 @@ cookMinutes: 35
 servings: 4 servings
 date: 2026-11-08
 tags: [soup, comfort-food, vegetables]
-adaptedFrom:
-  name: Emeril Lagasse, Food Network
-  url: https://www.foodnetwork.com/recipes/broccoli-and-cheese-soup-with-croutons-3644621
 ingredients:
   - section: Soup
     items:
@@ -29,7 +26,7 @@ ingredients:
     items:
       - 1 cup French bread cubes (½ to ¾ inch)
       - 2 tablespoons extra-virgin olive oil
-      - ¼ teaspoon Emeril's Essence or Creole seasoning
+      - ¼ teaspoon Creole seasoning
 steps:
   - "Make the croutons first: heat the oven to 400°F. Toss the bread cubes with the olive oil and seasoning, spread them on a small baking sheet and bake for about 6 minutes, stirring twice, until lightly golden. Let them cool a little."
   - Melt the 3 tablespoons butter in a medium pot over medium-high heat. Add the onions, salt, white pepper and nutmeg and cook, stirring, until soft, about 3 minutes. Add the garlic and thyme and stir for about 20 seconds, until fragrant.
@@ -43,6 +40,4 @@ tips:
   - If you use a regular blender, only fill it about halfway and hold the lid down with a towel. Hot soup can push the lid off.
 image: https://images.unsplash.com/photo-1584046748598-19108644d7ca
 imageAlt: "A mug of green broccoli soup with bread on the side"
-photoCredit: "Mick Haupt"
-photoCreditUrl: https://unsplash.com/@rocinante_11
 ---

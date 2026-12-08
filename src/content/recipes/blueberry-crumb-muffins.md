@@ -7,9 +7,6 @@ cookMinutes: 25
 servings: 8 muffins
 date: 2026-11-08
 tags: [baking, muffins, kid-friendly]
-adaptedFrom:
-  name: Allrecipes
-  url: https://www.allrecipes.com/recipe/6865/to-die-for-blueberry-muffins/
 ingredients:
   - section: Muffins
     items:
@@ -41,6 +38,4 @@ tips:
   - Don't overmix after adding the milk mixture, or the muffins turn out tough.
 image: https://images.unsplash.com/photo-1637087788449-222cf1da072a
 imageAlt: "Blueberry muffins on a wooden table with fresh blueberries"
-photoCredit: "Tayla Brand"
-photoCreditUrl: https://unsplash.com/@taylabrandpics
 ---

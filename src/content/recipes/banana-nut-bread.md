@@ -9,9 +9,6 @@ restLabel: Cool
 servings: 1 loaf (9 × 5 inches)
 date: 2026-11-07
 tags: [baking, quick-bread, bananas, make-ahead]
-adaptedFrom:
-  name: Food & Wine
-  url: https://www.foodandwine.com/recipes/banana-nut-bread
 ingredients:
   - ¾ cup coarsely chopped walnuts (3 ounces)
   - 1¼ cups unbleached all-purpose flour
@@ -37,6 +34,4 @@ tips:
   - The browner and spottier the bananas, the sweeter and more flavorful the bread.
 image: https://images.unsplash.com/photo-1569762404472-026308ba6b64
 imageAlt: Sliced loaf of banana bread
-photoCredit: Jeff Siepman
-photoCreditUrl: https://unsplash.com/@jeffsiepman
 ---

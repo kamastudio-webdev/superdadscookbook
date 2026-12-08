@@ -8,9 +8,6 @@ cookMinutes: 20
 servings: 12 servings (about ½ cup each)
 date: 2026-11-07
 tags: [rice, copycat, mexican, burrito-bowls]
-adaptedFrom:
-  name: Culinary Hill
-  url: https://www.culinaryhill.com/chipotle-cilantro-lime-rice/
 ingredients:
   - 2 cups basmati rice, not rinsed (or any long-grain white rice, rinsed)
   - 1 bay leaf
@@ -30,6 +27,4 @@ tips:
   - "Brown rice: use the same steps with longer times: about 40 minutes for basmati on the stove, 45 minutes for long-grain on the stove, or 60 to 70 minutes in a rice cooker. 2 cups of brown rice makes about 16 half-cup servings."
 image: https://images.unsplash.com/photo-1789991184293-224a84e41900
 imageAlt: Bowl of white rice mixed with fresh herbs
-photoCredit: Zoshua Colah
-photoCreditUrl: https://unsplash.com/@zoshuacolah
 ---

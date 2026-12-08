@@ -10,9 +10,6 @@ restLabel: Rest
 servings: 12 servings
 date: 2026-11-07
 tags: [one-pot, ground-beef, big-batch]
-adaptedFrom:
-  name: The Wholesome Dish
-  url: https://thewholesomedish.com/the-best-classic-chili/
 ingredients:
   - 2 tablespoons olive oil
   - 2 medium yellow onions, diced
@@ -42,6 +39,4 @@ tips:
   - Use a big pot. This doubled batch needs one that holds at least 6 quarts.
 image: https://images.unsplash.com/photo-1666819632298-fe15dc7d4c34
 imageAlt: Bowl of chili with beans and peppers
-photoCredit: Leanna Myers
-photoCreditUrl: https://unsplash.com/@myerslk88
 ---

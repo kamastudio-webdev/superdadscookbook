@@ -7,9 +7,6 @@ cookMinutes: 60
 servings: 8 servings
 date: 2026-11-08
 tags: [chicken, wings, game-day, low-carb]
-adaptedFrom:
-  name: GroupRecipes
-  url: http://www.grouprecipes.com/54132/heroin-wings.html
 ingredients:
   - 4 pounds chicken wings
   - 1 cup grated Parmesan cheese
@@ -30,6 +27,4 @@ tips:
   - These disappear fast. Make a double batch on two pans if you're feeding a crowd.
 image: https://images.unsplash.com/photo-1650939986300-ce9609921fa7
 imageAlt: "Crispy baked chicken wings with herbs"
-photoCredit: "Corey Watson"
-photoCreditUrl: https://unsplash.com/@cowiijay
 ---

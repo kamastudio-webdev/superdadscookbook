@@ -22,11 +22,9 @@ steps:
   - Move the pork to a warm platter. The wine should have cooked down to about half. If there's more than that, set the pot on the stove over medium-high heat and boil the liquid until you have about 1 cup.
   - Slice the pork and pour the sauce over it, or serve the sauce on the side in a gravy boat.
 tips:
-  - This comes from the family recipe binder, where it's credited to the Gourmet Cookbook.
+  - This comes from the family recipe binder.
   - Serve it with Potatoes Lyonnaise, the side dish on the same page in the binder.
   - Let the roast sit for about 10 minutes before slicing so the juices stay in the meat.
 image: https://images.unsplash.com/photo-1764458074076-41d0cb0bf1dd
 imageAlt: "Sliced roast on a holiday platter"
-photoCredit: "arte sanal"
-photoCreditUrl: https://unsplash.com/@artesanalcocinamos_parati
 ---

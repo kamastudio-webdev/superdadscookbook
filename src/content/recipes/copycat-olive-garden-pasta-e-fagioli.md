@@ -8,9 +8,6 @@ cookMinutes: 90
 servings: 8 servings
 date: 2026-11-08
 tags: [soup, copycat, feeds-a-crowd]
-adaptedFrom:
-  name: Top Secret Recipes (Todd Wilbur)
-  url: https://topsecretrecipes.com/olive-garden-pasta-e-fagioli-copycat-recipe.html
 ingredients:
   - 1 pound ground beef
   - 1 small onion, diced (1 cup)
@@ -39,6 +36,4 @@ tips:
   - The pasta keeps soaking up broth as it sits. If you're planning on leftovers, keep the cooked pasta in a separate container and add it to each bowl when you reheat.
 image: https://images.unsplash.com/photo-1726514731660-08f11ef1fdc1
 imageAlt: "Bowl of tomato soup with beans, pasta and vegetables"
-photoCredit: "Alimentos Fotogénicos"
-photoCreditUrl: https://unsplash.com/@alimentosfotogenicos
 ---

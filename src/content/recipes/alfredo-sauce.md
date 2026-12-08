@@ -29,6 +29,4 @@ tips:
   - If the sauce gets too thick as it sits, stir in a splash of milk.
 image: https://images.unsplash.com/photo-1645112411341-6c4fd023714a
 imageAlt: Creamy fettuccine Alfredo in a bowl
-photoCredit: engin akyurt
-photoCreditUrl: https://unsplash.com/@enginakyurt
 ---

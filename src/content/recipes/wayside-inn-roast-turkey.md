@@ -7,9 +7,6 @@ cookMinutes: 250
 servings: 10 to 12 servings
 date: 2026-11-08
 tags: [turkey, thanksgiving, holiday, stuffing]
-adaptedFrom:
-  name: A Treasury of Great Recipes (Mary and Vincent Price), via Cast Iron Chaos
-  url: https://modemac.com/roast-turkey-wayside-inn/
 ingredients:
   - section: Turkey
     items:
@@ -77,6 +74,4 @@ tips:
   - The sausage recipe makes more than the stuffing needs. Shape the rest into patties and fry them for breakfast.
 image: https://images.unsplash.com/photo-1606728035253-49e8a23146de
 imageAlt: "Whole roast turkey with a golden-brown skin"
-photoCredit: "Claudio Schwarz"
-photoCreditUrl: https://unsplash.com/@purzlbaum
 ---

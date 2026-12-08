@@ -45,6 +45,4 @@ tips:
   - The long, slow simmer is what makes the sauce thick and rich, so don't rush it.
 image: https://images.unsplash.com/photo-1586197132548-e2e19edf9f89
 imageAlt: "A pan of bubbling baked lasagna in the oven"
-photoCredit: "Kristine Tumanyan"
-photoCreditUrl: https://unsplash.com/@krstne
 ---

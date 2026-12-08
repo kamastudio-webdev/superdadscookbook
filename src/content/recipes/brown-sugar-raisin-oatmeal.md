@@ -24,6 +24,4 @@ steps:
   - Stir in the raisins and serve.
 image: https://images.unsplash.com/photo-1571860155542-28f639eeab61
 imageAlt: Bowl of oatmeal topped with dried fruit
-photoCredit: Bram Bakkers
-photoCreditUrl: https://unsplash.com/@brambakkers
 ---

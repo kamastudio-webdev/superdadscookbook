@@ -24,6 +24,4 @@ tips:
   - Let the cheese sit out for a few minutes before blending. Slightly softened cheese turns smooth faster.
 image: https://images.unsplash.com/photo-1442604699113-7d805614c476
 imageAlt: "Cheese and crackers on a cutting board"
-photoCredit: "Anita Peeples"
-photoCreditUrl: https://unsplash.com/@anitapeeples
 ---

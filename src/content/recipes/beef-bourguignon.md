@@ -1,6 +1,6 @@
 ---
 title: Beef Bourguignon
-description: Ina Garten's rich beef stew with bacon, carrots, mushrooms and pearl onions, slow-braised in red wine and Cognac and spooned over garlic-rubbed toast.
+description: A rich beef stew with bacon, carrots, mushrooms and pearl onions, slow-braised in red wine and Cognac and spooned over garlic-rubbed toast.
 category: Dinner
 cuisine: French
 prepMinutes: 30
@@ -8,9 +8,6 @@ cookMinutes: 135
 servings: 6 servings
 date: 2026-11-08
 tags: [beef, stew, dutch-oven, company]
-adaptedFrom:
-  name: Food Network (Ina Garten)
-  url: https://www.foodnetwork.com/recipes/ina-garten/beef-bourguignon-recipe-1942045
 ingredients:
   - section: Stew
     items:
@@ -52,6 +49,4 @@ tips:
   - Dry the beef well before browning. Wet meat steams instead of getting a deep brown crust.
 image: https://images.unsplash.com/photo-1667396702543-a239efa7a7f2
 imageAlt: "Bowl of beef stew with mushrooms and a dark wine sauce"
-photoCredit: "Dai López"
-photoCreditUrl: https://unsplash.com/@dpezto
 ---

@@ -8,9 +8,6 @@ cookMinutes: 30
 servings: 6 servings
 date: 2026-11-08
 tags: [chicken, grilled, restaurant-favorite]
-adaptedFrom:
-  name: Food.com (princessbride029)
-  url: https://www.food.com/recipe/original-carrabbas-chicken-bryan-not-copycat-361631
 ingredients:
   - section: Chicken
     items:
@@ -38,9 +35,7 @@ steps:
   - When the chicken is almost done, top each breast with 2 ounces of goat cheese and let it warm on the grill until soft.
   - Set the chicken on plates and spoon the lemon butter sauce over the top.
 tips:
-  - Matt triples this recipe. The original is written for 2 chicken breasts, so every amount here is three times that, and the 12 ounces of goat cheese covers 6 breasts at 2 ounces each.
+  - This makes 6 chicken breasts, with 2 ounces of goat cheese on each. Use the ½× button for 3.
 image: https://images.unsplash.com/photo-1532550907401-a500c9a57435
 imageAlt: "Grilled chicken breast with lemon slices and herbs"
-photoCredit: "Mark DeYoung"
-photoCreditUrl: https://unsplash.com/@tempestdesigner
 ---

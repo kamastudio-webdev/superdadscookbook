@@ -39,6 +39,4 @@ tips:
   - Cover leftovers and keep them in the fridge.
 image: https://images.unsplash.com/photo-1509461399763-ae67a981b254
 imageAlt: "A slice of pumpkin pie with whipped cream"
-photoCredit: "Element5 Digital"
-photoCreditUrl: https://unsplash.com/@element5digital
 ---

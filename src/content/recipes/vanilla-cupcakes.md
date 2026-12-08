@@ -7,9 +7,6 @@ cookMinutes: 22
 servings: 12 cupcakes
 date: 2026-11-06
 tags: [baking, birthdays, kid-friendly]
-adaptedFrom:
-  name: Natasha's Kitchen
-  url: https://natashaskitchen.com/perfect-vanilla-cupcake-recipe/
 ingredients:
   - 1¼ cups all-purpose flour
   - 1¼ teaspoons baking powder
@@ -32,6 +29,4 @@ tips:
   - The 5 minutes of beating the butter and sugar is what makes these light, so don't rush it.
 image: https://images.unsplash.com/photo-1486427944299-d1955d23e34d
 imageAlt: Row of frosted cupcakes topped with sprinkles
-photoCredit: Brooke Lark
-photoCreditUrl: https://unsplash.com/@brookelark
 ---

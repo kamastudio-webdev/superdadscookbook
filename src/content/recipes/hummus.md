@@ -24,6 +24,4 @@ steps:
   - Taste and add a little more salt or lemon juice if it needs it. Serve right away, or cover and refrigerate for up to 5 days.
 image: https://images.unsplash.com/photo-1637949385162-e416fb15b2ce
 imageAlt: Bowl of creamy hummus topped with olive oil, chickpeas and paprika
-photoCredit: Ludovic Avice
-photoCreditUrl: https://unsplash.com/@loudmotion
 ---

@@ -1,6 +1,6 @@
 ---
 title: Boned, Rolled, and Tied Turkey with Cranberry Compote
-description: Chef Todd English's holiday turkey, boned and rolled around a creamy ground turkey and pork stuffing, roasted with a maple glaze and served in neat slices with a spiced cranberry compote.
+description: A holiday turkey, boned and rolled around a creamy ground turkey and pork stuffing, roasted with a maple glaze and served in neat slices with a spiced cranberry compote.
 category: Dinner
 prepMinutes: 90
 cookMinutes: 170
@@ -9,9 +9,6 @@ restLabel: Rest
 servings: 8 to 10 servings
 date: 2026-11-08
 tags: [turkey, thanksgiving, holiday, stuffing]
-adaptedFrom:
-  name: Martha Stewart (Chef Todd English)
-  url: https://www.marthastewart.com/318250/boned-rolled-and-tied-turkey
 ingredients:
   - section: Turkey and stuffing
     items:
@@ -65,6 +62,4 @@ tips:
   - The compote can be made a day or two ahead and kept in the fridge.
 image: https://images.unsplash.com/photo-1672055905697-a76628065802
 imageAlt: "Slicing a roast turkey on a cutting board"
-photoCredit: "Julia Fiander"
-photoCreditUrl: https://unsplash.com/@julia_fiander
 ---

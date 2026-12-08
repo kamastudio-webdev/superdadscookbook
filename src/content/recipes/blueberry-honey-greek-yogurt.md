@@ -25,6 +25,4 @@ tips:
   - Keep the cups covered in the fridge and eat them within about 5 days.
 image: https://images.unsplash.com/photo-1633104060731-32143505bacc
 imageAlt: Bowl of yogurt topped with blueberries and granola
-photoCredit: Shayna Douglas
-photoCreditUrl: https://unsplash.com/@itsmaemedia
 ---

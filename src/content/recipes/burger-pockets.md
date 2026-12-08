@@ -44,9 +44,7 @@ tips:
   - The special sauce is also really good with sweet potato fries.
   - "Breakfast pockets: fill them with scrambled eggs, cooked breakfast sausage or bacon, onion, garlic, bell peppers and sharp cheddar. Dip in salsa or hot sauce."
   - "Chicken bacon ranch pockets: fill them with shredded cooked chicken, crumbled crispy bacon, ranch dressing and sharp white cheddar. Dip in extra ranch."
-  - These come from the Sunset Highway Farm bread class, where they're called Burger Bombs.
+  - These are also known as Burger Bombs.
 image: https://images.unsplash.com/photo-1792997640568-76babfead1c1
 imageAlt: "Golden brown baked stuffed buns on a board"
-photoCredit: "Mustafa akın"
-photoCreditUrl: https://unsplash.com/@msaimakin
 ---

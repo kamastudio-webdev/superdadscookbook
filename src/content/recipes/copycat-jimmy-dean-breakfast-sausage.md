@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 12 servings (3 pounds)
 date: 2026-11-07
 tags: [pork, make-ahead, copycat]
-adaptedFrom:
-  name: Budget101
-  url: https://www.budget101.com/recipes/3886-copycat-jimmy-dean-breakfast-sausage/
 ingredients:
   - 3 pounds (48 ounces) ground pork, or ground turkey
   - 2¼ teaspoons salt
@@ -33,9 +30,7 @@ tips:
   - "Maple version: use 9 tablespoons maple syrup (½ cup plus 1 tablespoon), 1 tablespoon salt, 1½ teaspoons MSG (optional), and ¾ teaspoon each of coriander and black pepper. Mix the syrup in with the seasonings."
   - Fry a small spoonful first and taste it, then adjust the salt or heat before you shape the rest.
   - Ground turkey works in place of the pork. Cook turkey sausage to 165°F.
-  - The source recipe is written for 1 pound of pork, and Matt's copy is tripled. For 1 pound, use a third of each seasoning.
+  - This batch seasons 3 pounds of pork. For 1 pound, use a third of each seasoning.
 image: https://images.unsplash.com/photo-1533060496641-85192bac9b17
 imageAlt: Sausage links and patties cooking on a grill
-photoCredit: Phil Hearing
-photoCreditUrl: https://unsplash.com/@philhearing
 ---

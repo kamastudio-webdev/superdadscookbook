@@ -10,9 +10,6 @@ restLabel: Rest
 servings: 12 servings
 date: 2026-11-07
 tags: [pasta, casserole, comfort-food, feeds-a-crowd]
-adaptedFrom:
-  name: Allrecipes
-  url: https://www.allrecipes.com/recipe/23600/worlds-best-lasagna/
 ingredients:
   - section: Meat sauce
     items:
@@ -58,6 +55,4 @@ tips:
   - The sauce can be made a day ahead and kept in the fridge. Warm it up before you start layering.
 image: https://images.unsplash.com/photo-1759409117421-1a64af35f118
 imageAlt: Baked lasagna in a pan
-photoCredit: Clare Andrews
-photoCreditUrl: https://unsplash.com/@airfryeruk
 ---

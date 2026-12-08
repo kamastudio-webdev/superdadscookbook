@@ -28,6 +28,4 @@ tips:
   - Spoon the sauce over pasta, rice or crusty bread.
 image: https://images.unsplash.com/photo-1612547945552-8782fa60a8e8
 imageAlt: "Chicken in tomato sauce on a white plate"
-photoCredit: "logan jeffrey"
-photoCreditUrl: https://unsplash.com/@foodjetsexpress
 ---

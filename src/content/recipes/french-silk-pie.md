@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 8 servings (one 9-inch pie)
 date: 2026-11-07
 tags: [pie, chocolate, holiday, make-ahead]
-adaptedFrom:
-  name: Handle the Heat
-  url: https://handletheheat.com/french-silk-pie/
 ingredients:
   - section: Crust
     items:
@@ -46,6 +43,4 @@ tips:
   - Make sure the chocolate mixture has cooled before adding it to the butter, or the butter will melt and the filling won't get fluffy.
 image: https://images.unsplash.com/photo-1697320829260-04649aff7745
 imageAlt: Chocolate cream pie topped with whipped cream
-photoCredit: Charis Filer
-photoCreditUrl: https://unsplash.com/@cfiler
 ---

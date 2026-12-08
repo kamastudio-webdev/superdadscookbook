@@ -8,9 +8,6 @@ cookMinutes: 135
 servings: 6 to 8 servings (24 tacos)
 date: 2026-11-07
 tags: [pork, tacos, mexican, crowd-pleaser]
-adaptedFrom:
-  name: NYT Cooking (Kim Severson)
-  url: https://cooking.nytimes.com/recipes/1012463-tacos-de-carnitas
 ingredients:
   - section: Carnitas
     items:
@@ -42,6 +39,4 @@ tips:
   - Leftover carnitas also make a great filling for burritos, tamales or empanadas.
 image: https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9
 imageAlt: Pork tacos with cilantro, onion and lime
-photoCredit: Frankie Lopez
-photoCreditUrl: https://unsplash.com/@frankielopez
 ---

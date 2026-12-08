@@ -7,9 +7,6 @@ cookMinutes: 20
 servings: 6 to 8 servings
 date: 2026-11-06
 tags: [fried, kid-friendly, copycat]
-adaptedFrom:
-  name: A Mother Thing
-  url: https://www.amotherthing.com/?p=26312
 ingredients:
   - section: Chicken
     items:
@@ -58,6 +55,4 @@ tips:
   - Keep the oil close to 350°F with a thermometer. Too hot and the breading burns before the chicken cooks through; too cool and the tenders come out greasy.
 image: https://images.unsplash.com/photo-1647724394693-2c93af726785
 imageAlt: Crispy fried chicken tenders with a cup of dipping sauce
-photoCredit: Samuel Isaacs
-photoCreditUrl: https://unsplash.com/@sisacreative
 ---

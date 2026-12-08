@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 16 thin slices (one 9-inch pie)
 date: 2026-11-12
 tags: [pie, chocolate, peanut-butter, make-ahead]
-adaptedFrom:
-  name: JoyFoodSunshine
-  url: https://joyfoodsunshine.com/chocolate-peanut-butter-pie/
 ingredients:
   - section: Oreo crust
     items:
@@ -56,6 +53,4 @@ tips:
   - Short on time? The site's other Chocolate Peanut Butter Pie is quicker. It uses store-bought whipped topping and skips the chocolate layer.
 image: https://images.unsplash.com/photo-1584468032475-bd4346baed4f
 imageAlt: "A chocolate cream pie topped with dollops of whipped cream, with one slice served on a plate"
-photoCredit: "David Holifield"
-photoCreditUrl: https://unsplash.com/@davidholifield
 ---

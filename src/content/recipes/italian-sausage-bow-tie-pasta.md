@@ -8,9 +8,6 @@ cookMinutes: 30
 servings: 4 to 6 servings
 date: 2026-11-07
 tags: [pasta, weeknight, kid-friendly]
-adaptedFrom:
-  name: Love Bakes Good Cakes
-  url: https://www.lovebakesgoodcakes.com/italian-sausage-with-bow-tie-pasta/
 ingredients:
   - 1 package (12 ounces) bow tie pasta
   - 2 tablespoons olive oil
@@ -35,6 +32,4 @@ tips:
   - Leftovers reheat well and make a good next-day lunch.
 image: https://images.unsplash.com/photo-1599749011927-9a77278bfa61
 imageAlt: Bow tie pasta in tomato sauce
-photoCredit: Megan Bucknall
-photoCreditUrl: https://unsplash.com/@meganmarkham
 ---

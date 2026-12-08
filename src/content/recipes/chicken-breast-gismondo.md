@@ -30,6 +30,4 @@ steps:
   - Pile the spinach on a warmed platter, lay the chicken on top and pour the mushrooms over it.
 image: https://images.unsplash.com/photo-1562967914-608f82629710
 imageAlt: "A breaded chicken cutlet on a bed of greens"
-photoCredit: "Léo Roza"
-photoCreditUrl: https://unsplash.com/@leoroza
 ---

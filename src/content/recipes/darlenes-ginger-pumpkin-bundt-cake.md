@@ -29,6 +29,4 @@ tips:
   - "To make donuts instead: spray a donut pan with cooking spray (like Pam) and fill it with batter. Bake at 350°F for 15 minutes, let them cool slightly, then move them to a cooling rack."
 image: https://images.unsplash.com/photo-1564677156437-a37dfb30bbf6
 imageAlt: Bundt cake drizzled with white icing on a cake plate
-photoCredit: Jen Theodore
-photoCreditUrl: https://unsplash.com/@jentheodore
 ---

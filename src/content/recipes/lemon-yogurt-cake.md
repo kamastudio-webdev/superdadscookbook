@@ -9,9 +9,6 @@ restLabel: Cool
 servings: 8 slices (1 loaf)
 date: 2026-11-08
 tags: [lemon, loaf-cake, baking]
-adaptedFrom:
-  name: Food Network (Ina Garten)
-  url: https://www.foodnetwork.com/recipes/ina-garten/lemon-yogurt-cake-recipe-1947092
 ingredients:
   - section: Cake
     items:
@@ -47,6 +44,4 @@ tips:
   - A 9 x 5-inch loaf pan works too. The loaf will be a little flatter, so start checking it a few minutes early.
 image: https://images.unsplash.com/photo-1691242720281-9269de4d9f86
 imageAlt: "A lemon loaf cake with lemon slices"
-photoCredit: "The Design Lady"
-photoCreditUrl: https://unsplash.com/@sarah35
 ---

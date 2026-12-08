@@ -8,9 +8,6 @@ cookMinutes: 45
 servings: 4 servings
 date: 2026-11-08
 tags: [chicken, fried, crowd-pleaser]
-adaptedFrom:
-  name: Food Network (Bobby Flay)
-  url: https://www.foodnetwork.com/recipes/bobby-flay/chicken-parmigiana-recipe-1952359
 ingredients:
   - section: Tomato sauce
     items:
@@ -51,6 +48,4 @@ tips:
   - Pound the chicken to an even ¼ to ½ inch so it cooks through in the short time in the pan and oven.
 image: https://images.unsplash.com/photo-1638525136591-ab94ebe13afe
 imageAlt: "Breaded chicken cutlet in tomato sauce with spaghetti"
-photoCredit: "The-Lore"
-photoCreditUrl: https://unsplash.com/@soumeya
 ---

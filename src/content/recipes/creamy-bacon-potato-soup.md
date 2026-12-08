@@ -7,9 +7,6 @@ cookMinutes: 40
 servings: 6 servings
 date: 2026-11-08
 tags: [soup, one-pot, comfort-food]
-adaptedFrom:
-  name: Sugar Spun Run
-  url: https://sugarspunrun.com/creamy-potato-soup-recipe/
 ingredients:
   - 6 slices uncooked bacon, cut into small pieces
   - 3 tablespoons butter (salted or unsalted)
@@ -40,6 +37,4 @@ tips:
   - For a completely smooth soup, blend all of it in batches. Blending only half keeps some potato chunks for texture.
 image: https://images.unsplash.com/photo-1734772682896-2db9bf254596
 imageAlt: "Creamy potato soup topped with bacon bits in a red bowl"
-photoCredit: "Snappr"
-photoCreditUrl: https://unsplash.com/@snappr
 ---

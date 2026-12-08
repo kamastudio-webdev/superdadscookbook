@@ -9,9 +9,6 @@ restLabel: Soak
 servings: 6 servings
 date: 2026-11-08
 tags: [chicken, copycat, baked, kid-friendly]
-adaptedFrom:
-  name: Kevin Is Cooking
-  url: https://keviniscooking.com/my-oven-fried-chicken-kfc-copycat/
 ingredients:
   - section: Chicken
     items:
@@ -48,6 +45,4 @@ tips:
   - For boneless breasts, bake about 10 minutes per side.
 image: https://images.unsplash.com/photo-1742936401708-dd1b132f06db
 imageAlt: "Golden, crispy fried chicken piled on a plate"
-photoCredit: "Gennady Zakharin"
-photoCreditUrl: https://unsplash.com/@gennady107
 ---

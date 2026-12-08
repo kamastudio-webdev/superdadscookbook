@@ -43,12 +43,10 @@ steps:
   - Squeeze the lemon juice over the egg and stir gently. The egg and lemon turn the dressing creamy.
   - Right before serving, scatter the Parmesan and croutons over the top and toss lightly.
 tips:
-  - This one comes from the family recipe binder, where it's credited to Mary and Vincent Price's A Treasury of Great Recipes.
+  - This one comes from the family recipe binder.
   - If you're adding the egg raw or barely cooked, use a pasteurized egg, especially when serving little ones or anyone pregnant.
   - Getting the romaine fully dry matters. Wet leaves won't hold the dressing.
   - Toss the salad at the table just before eating, so the croutons stay crunchy.
 image: https://images.unsplash.com/photo-1550304943-4f24f54ddde9
 imageAlt: "Caesar salad with romaine, croutons and Parmesan"
-photoCredit: "Chris Tweten"
-photoCreditUrl: https://unsplash.com/@ctwtn
 ---

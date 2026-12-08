@@ -7,9 +7,6 @@ cookMinutes: 20
 servings: 2 to 3 servings
 date: 2026-11-08
 tags: [potato-salad, side-dish, cookout, vegetarian]
-adaptedFrom:
-  name: Just Vegetable Recipes
-  url: http://www.justvegetablerecipes.com/rprint-p3-0041357.htm
 ingredients:
   - 2 medium red-skin potatoes
   - 1 to 2 sour pickles
@@ -29,6 +26,4 @@ tips:
   - This makes a small bowl. Double or triple everything for a cookout.
 image: https://images.unsplash.com/photo-1757715375767-35ddb5ca9118
 imageAlt: "Creamy potato salad with herbs in a bowl"
-photoCredit: "Zayed Ahmed Zadu"
-photoCreditUrl: https://unsplash.com/@zayed_ahmed_zadu
 ---

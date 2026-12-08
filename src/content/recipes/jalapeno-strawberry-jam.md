@@ -9,9 +9,6 @@ restLabel: Cool and seal
 servings: 8 half-pint jars
 date: 2026-11-08
 tags: [canning, jam, strawberries, gifts]
-adaptedFrom:
-  name: Allrecipes
-  url: http://allrecipes.com/recipe/jalapeno-strawberry-jam/
 ingredients:
   - 4 cups crushed strawberries
   - 1 cup finely minced jalapeño peppers
@@ -38,6 +35,4 @@ tips:
   - Refrigerate jars after opening.
 image: https://images.unsplash.com/photo-1569614078353-2bf54d3acc0d
 imageAlt: "A jar of strawberry jam with fresh strawberries"
-photoCredit: "Lucinda Hershberger"
-photoCreditUrl: https://unsplash.com/@lacylucy
 ---

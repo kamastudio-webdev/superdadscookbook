@@ -32,6 +32,4 @@ tips:
   - The steak is easier to slice thin if you put it in the freezer for 20 to 30 minutes first.
 image: https://images.unsplash.com/photo-1702705487239-10a1ca715454
 imageAlt: "Glazed beef strips stir-fried with peppers and green onions"
-photoCredit: "Deepak Thapa"
-photoCreditUrl: https://unsplash.com/@dthapa
 ---

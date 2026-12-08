@@ -1,6 +1,6 @@
 ---
 title: Basic Marinara Sauce
-description: An old-fashioned, slow-simmered tomato sauce from The James Beard Cookbook, built on bacon, onions and garlic with a few anchovies for depth.
+description: An old-fashioned, slow-simmered tomato sauce built on bacon, onions and garlic with a few anchovies for depth.
 category: Basics
 cuisine: Italian
 prepMinutes: 20
@@ -31,6 +31,4 @@ tips:
   - The anchovies melt away and add a savory depth. You won't taste fish.
 image: https://images.unsplash.com/photo-1752627559682-9b7f0f0ded4e
 imageAlt: "Tomato sauce being stirred with a wooden spoon"
-photoCredit: "stephan de MARANTHI"
-photoCreditUrl: https://unsplash.com/@maranthi
 ---

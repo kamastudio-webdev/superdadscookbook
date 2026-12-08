@@ -8,9 +8,6 @@ cookMinutes: 20
 servings: 6 to 8 servings
 date: 2026-11-08
 tags: [pasta, kid-friendly, sausage, weeknight]
-adaptedFrom:
-  name: Giada De Laurentiis, Food Network
-  url: https://foodnetwork.co.uk/recipes/round-and-round-pasta
 ingredients:
   - section: Pasta
     items:
@@ -40,6 +37,4 @@ tips:
   - Take the mascarpone out of the fridge when you start the water so it whisks smooth.
 image: https://images.unsplash.com/photo-1576469949192-17aca8b3a4d1
 imageAlt: "A bowl of pasta with vegetables"
-photoCredit: "Gerard Richard"
-photoCreditUrl: https://unsplash.com/@gerardtrichard
 ---

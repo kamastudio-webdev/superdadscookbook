@@ -8,9 +8,6 @@ cookMinutes: 225
 servings: 4 to 6 servings
 date: 2026-11-28
 tags: [chili, beef, pork, contest-winner]
-adaptedFrom:
-  name: International Chili Society
-  url: https://chilicookoff.com/winning-recipes/details/36
 ingredients:
   - 2½ pounds beef brisket, cut into 1-inch cubes
   - 1 pound lean ground pork
@@ -33,14 +30,12 @@ steps:
   - Add everything else and stir well.
   - Cover and simmer for 3 to 4 hours, stirring now and then, until the meat is tender and the chili is thick and bubbly.
 tips:
-  - Fred Drexel was the California state champion when his Butterfield Stageline chili won the World's Championship Chili Cookoff at Hollywood Park in 1981. This version of the recipe ran in an old Wesson Oil and Hunt's Tomato Sauce newspaper ad.
-  - The International Chili Society's copy of the recipe also adds a dash of Tabasco, and it names Budweiser for the beer and Gebhardt for the chili powder.
+  - Fred Drexel was the California state champion when his Butterfield Stageline chili won the World's Championship Chili Cookoff at Hollywood Park in 1981.
+  - For a little extra kick, add a dash of Tabasco with the other seasonings.
   - Start with 4 tablespoons of chili powder. Taste after the first couple of hours and stir in more if you want it hotter.
   - If the pot is crowded, brown the meat in two batches so it browns instead of steaming.
   - If the chili is still thin near the end, take the lid off for the last 30 minutes so it can thicken.
   - This is contest-style chili with no beans. Serve it with crackers, shredded cheese and chopped onion.
 image: https://images.unsplash.com/photo-1790701909034-6c7b45c7b58a
 imageAlt: "A bowl of chili topped with melted cheese, sour cream and green onions"
-photoCredit: "Chad Montano"
-photoCreditUrl: https://unsplash.com/@briewilly
 ---

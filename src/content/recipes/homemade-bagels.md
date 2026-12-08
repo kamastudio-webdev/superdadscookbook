@@ -9,9 +9,6 @@ restLabel: Rise
 servings: 8 bagels
 date: 2026-11-07
 tags: [baking, bagels, breakfast]
-adaptedFrom:
-  name: Sally's Baking Addiction
-  url: https://sallysbakingaddiction.com/homemade-bagels/
 ingredients:
   - section: Dough
     items:
@@ -45,6 +42,4 @@ tips:
   - The dough should stay stiff. Adding too much flour while kneading makes dry, dense bagels.
 image: https://images.unsplash.com/photo-1610735458851-bf3be7078588
 imageAlt: Homemade bagels cooling on a wire rack
-photoCredit: Alejandra Cifre González
-photoCreditUrl: https://unsplash.com/@alexciland
 ---

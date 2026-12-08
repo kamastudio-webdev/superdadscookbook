@@ -26,6 +26,4 @@ steps:
   - Serve over rice or mashed potatoes.
 image: https://images.unsplash.com/photo-1756652242315-a700af040e0e
 imageAlt: "Cooked chicken with carrots and green beans"
-photoCredit: "Joceline Painho"
-photoCreditUrl: https://unsplash.com/@jpainho
 ---

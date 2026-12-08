@@ -25,6 +25,4 @@ tips:
   - Good toppings are powdered sugar, syrup, a squeeze of lemon or fresh fruit.
 image: https://images.unsplash.com/photo-1551978027-76ccba5cf302
 imageAlt: Puffy oven pancake in a cast iron skillet
-photoCredit: sheri silver
-photoCreditUrl: https://unsplash.com/@sheri_silver
 ---

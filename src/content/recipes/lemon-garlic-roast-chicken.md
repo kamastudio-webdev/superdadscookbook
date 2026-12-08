@@ -1,15 +1,12 @@
 ---
 title: Lemon and Garlic Roast Chicken
-description: Ina Garten's whole roast chicken stuffed with thyme, lemon and garlic, covered with bacon while it roasts, and served with a quick white wine pan gravy.
+description: A whole roast chicken stuffed with thyme, lemon and garlic, covered with bacon while it roasts, and served with a quick white wine pan gravy.
 category: Dinner
 prepMinutes: 20
 cookMinutes: 100
 servings: 3 to 4 servings
 date: 2026-11-08
 tags: [chicken, roast, sunday-dinner]
-adaptedFrom:
-  name: Food Network (Ina Garten)
-  url: https://www.foodnetwork.com/recipes/ina-garten/lemon-and-garlic-roast-chicken-recipe-1943298
 ingredients:
   - 1 roasting chicken (5 to 6 pounds)
   - Kosher salt
@@ -35,6 +32,4 @@ tips:
   - Squeeze the soft roasted garlic out of its skin and spread it on the chicken or on bread.
 image: https://images.unsplash.com/photo-1615557960916-5f4791effe9d
 imageAlt: "Whole roast chicken in a skillet with lemon and herbs"
-photoCredit: "Cisco Lin"
-photoCreditUrl: https://unsplash.com/@cok3nosugar
 ---

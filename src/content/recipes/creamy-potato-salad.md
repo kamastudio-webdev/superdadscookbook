@@ -7,9 +7,6 @@ cookMinutes: 20
 servings: 6 servings
 date: 2026-11-06
 tags: [cookouts, make-ahead, vegetarian]
-adaptedFrom:
-  name: Inspired Taste
-  url: https://www.inspiredtaste.net/22809/simple-potato-salad-recipe/
 ingredients:
   - 2 pounds small yellow, red or white potatoes
   - 1 tablespoon apple cider vinegar (wine or rice vinegar also work)
@@ -32,6 +29,4 @@ steps:
   - Season with salt and pepper. If you have time, refrigerate for at least 30 minutes before serving.
 image: https://images.unsplash.com/photo-1735132672415-3851da13d5ea
 imageAlt: Plate of creamy potato salad on a wooden table
-photoCredit: Raymond Petrik
-photoCreditUrl: https://unsplash.com/@raymondpetrik
 ---

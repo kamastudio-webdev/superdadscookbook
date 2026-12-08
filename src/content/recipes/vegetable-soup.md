@@ -26,11 +26,9 @@ steps:
   - Turn the heat down so the soup bubbles gently, put the lid on and cook for 35 to 45 minutes, until a fork slides easily into the potatoes and turnips.
   - Stir in the cabbage and simmer until it's soft, about 10 to 15 minutes more. Taste and add more salt and pepper if it needs it.
 tips:
-  - This one comes from the family recipe binder, where it's credited to the Joy of Cooking.
+  - This one comes from the family recipe binder.
   - Stock makes a richer soup than water. If you use salted store-bought broth, hold back some of the salt and add it at the end to taste.
   - Like most soups, it tastes even better the next day.
 image: https://images.unsplash.com/photo-1643786661490-966f1877effa
 imageAlt: "Two bowls of vegetable soup with peas and carrots"
-photoCredit: "Elena Leya"
-photoCreditUrl: https://unsplash.com/@foodistika
 ---

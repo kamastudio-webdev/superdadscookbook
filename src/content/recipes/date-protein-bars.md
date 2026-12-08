@@ -37,6 +37,4 @@ tips:
   - Store the bars in a covered container in the fridge.
 image: https://images.unsplash.com/photo-1633360821154-1935fb5671e6
 imageAlt: Homemade oat bar on a white background
-photoCredit: Towfiqu barbhuiya
-photoCreditUrl: https://unsplash.com/@towfiqu999999
 ---

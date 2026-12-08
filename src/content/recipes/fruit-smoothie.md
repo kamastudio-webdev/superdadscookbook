@@ -23,6 +23,4 @@ steps:
   - Pour into glasses and serve right away.
 image: https://images.unsplash.com/photo-1757597738356-11d378869593
 imageAlt: Berry smoothie in a glass, seen from above
-photoCredit: Daniel Manta
-photoCreditUrl: https://unsplash.com/@1dmanta
 ---

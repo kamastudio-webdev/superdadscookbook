@@ -31,6 +31,4 @@ tips:
   - "No self-rising flour? For each cup, use 1 cup all-purpose flour plus 1½ teaspoons baking powder and ¼ teaspoon salt."
 image: https://images.unsplash.com/photo-1468769458611-1c88091fcd94
 imageAlt: "Strawberry shortcake with whipped cream and sliced strawberries"
-photoCredit: "Joseph Gonzalez"
-photoCreditUrl: https://unsplash.com/@miracletwentyone
 ---

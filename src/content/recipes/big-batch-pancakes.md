@@ -27,6 +27,4 @@ tips:
   - Leftover pancakes freeze well. Cool them, freeze in a single layer, then bag them and reheat in the toaster.
 image: https://images.unsplash.com/photo-1541288097308-7b8e3f58c4c6
 imageAlt: Tall stack of golden pancakes
-photoCredit: Luke Pennystan
-photoCreditUrl: https://unsplash.com/@lukepennystan
 ---

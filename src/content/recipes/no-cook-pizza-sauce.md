@@ -10,9 +10,6 @@ restLabel: Rest
 servings: 2 large pizzas (about 1½ cups)
 date: 2026-11-07
 tags: [pizza-night, sauce, no-cook]
-adaptedFrom:
-  name: Allrecipes
-  url: https://www.allrecipes.com/recipe/17319/exquisite-pizza-sauce/
 ingredients:
   - 1 can (6 ounces) tomato paste
   - ¾ cup warm water (6 fluid ounces, about 110°F)

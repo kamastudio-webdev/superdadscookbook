@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 3 gingerbread houses
 date: 2026-11-07
 tags: [christmas, holiday, baking, kids-project]
-adaptedFrom:
-  name: Sugar Geek Show
-  url: https://sugargeekshow.com/gingerbread-house-recipe/
 ingredients:
   - section: Gingerbread
     items:
@@ -46,11 +43,9 @@ steps:
   - Mix on low until the sugar is wet, then turn the mixer up to high for 1 to 2 minutes. Add the vanilla and keep whipping until the icing turns bright white. It doesn't need more than 5 minutes in all.
   - Scoop the icing into a container with a tight lid right away so it doesn't crust over. Use it thick to glue the walls and roof together, or stir in a few drops of water at a time to thin it for piping details.
 tips:
-  - You'll need a gingerbread house template for the walls and roof. The source page has one you can print.
+  - You'll need a gingerbread house template for the walls and roof. Search online for a printable one.
   - Matt's printed copy was scaled up to 8 houses, which is 2⅔ times everything here (about 4⅔ pounds of flour and 2⅔ eggs). That's more dough than a home stand mixer can handle, so make separate batches instead. Three batches make 9 houses.
   - The icing isn't cooked, so use pasteurized egg whites from a carton.
 image: https://images.unsplash.com/photo-1639610834112-dece5b9952cd
 imageAlt: Gingerbread house decorated with icing and candy
-photoCredit: Isabela Kronemberger
-photoCreditUrl: https://unsplash.com/@kronemberger
 ---

@@ -10,9 +10,6 @@ restLabel: Marinate
 servings: 4 sandwiches
 date: 2026-11-07
 tags: [sandwich, pork, panini-press]
-adaptedFrom:
-  name: Tasting Table
-  url: https://www.tastingtable.com/686406/cuban-sandwich-recipe/
 ingredients:
   - section: Roast pork
     items:
@@ -51,6 +48,4 @@ tips:
   - The pork keeps cooking a few degrees while it rests. The USDA recommends cooking pork to 145°F.
 image: https://images.unsplash.com/photo-1633641471128-5f32086b98c6
 imageAlt: Pressed sandwich cut in half on a board
-photoCredit: Hybrid Storytellers
-photoCreditUrl: https://unsplash.com/@hybridstorytellers
 ---

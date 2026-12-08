@@ -7,9 +7,6 @@ cookMinutes: 20
 servings: 16 bars
 date: 2026-11-07
 tags: [make-ahead, snack, lunchbox, copycat]
-adaptedFrom:
-  name: Feasting on Fruit
-  url: https://feastingonfruit.com/diy-chocolate-chip-clif-bars/
 ingredients:
   - section: Date mixture
     items:
@@ -40,6 +37,4 @@ tips:
   - Use crispy brown rice cereal, not puffed rice, so the bars keep their crunch.
 image: https://images.unsplash.com/photo-1622485832460-7e78062fcb10
 imageAlt: Stacked oat bars with chocolate chips
-photoCredit: Nature Zen
-photoCreditUrl: https://unsplash.com/@nature_zen
 ---

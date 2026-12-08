@@ -10,9 +10,6 @@ restLabel: Season
 servings: 12 sandwiches
 date: 2026-11-08
 tags: [barbecue, feeds-a-crowd, sandwiches]
-adaptedFrom:
-  name: Tyler Florence, Food Network
-  url: https://www.foodnetwork.com/recipes/tyler-florence/pulled-pork-barbecue-recipe-1953137
 ingredients:
   - section: Dry rub
     items:
@@ -53,6 +50,4 @@ tips:
   - Put the rub on the night before and the pork is ready to go straight into the oven in the morning.
 image: https://images.unsplash.com/photo-1696236808024-3cd3b8eddb01
 imageAlt: "A pulled pork sandwich on a toasted bun"
-photoCredit: "Ricardo IV Tamayo"
-photoCreditUrl: https://unsplash.com/@ricardo4to
 ---

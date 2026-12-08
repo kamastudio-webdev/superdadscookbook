@@ -37,6 +37,4 @@ tips:
   - About 1 cup of uncooked long-grain rice makes the 3 cups of cooked rice. Cook it first so it's ready to stir in.
 image: https://images.unsplash.com/photo-1709731104921-74ed63f7c4ef
 imageAlt: "Tomato rice with meat and peppers in a blue bowl"
-photoCredit: "Anni Alamgir"
-photoCreditUrl: https://unsplash.com/@annialmgr
 ---

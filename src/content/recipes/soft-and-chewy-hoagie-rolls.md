@@ -9,9 +9,6 @@ restLabel: Rise
 servings: 4 to 8 rolls
 date: 2026-11-07
 tags: [baking, bread, sandwiches, stand-mixer]
-adaptedFrom:
-  name: The Kitchen Whisperer
-  url: https://www.thekitchenwhisperer.net/2012/07/02/super-soft-n-chewy-hoagie-rolls/
 ingredients:
   - 3½ to 4 cups bread flour (448 to 512 g)
   - 1¼ cups plus 2 tablespoons to 1½ cups warm water, 110 to 115°F (308 to 355 g)
@@ -35,6 +32,4 @@ tips:
   - An instant-read thermometer is the surest way to tell the rolls are done. Look for 200°F in the middle.
 image: https://images.unsplash.com/photo-1610364274504-7c79ce864793
 imageAlt: Long bread roll sliced on a cutting board
-photoCredit: Victoria Shes
-photoCreditUrl: https://unsplash.com/@victoriakosmo
 ---

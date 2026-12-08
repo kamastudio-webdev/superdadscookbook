@@ -1,6 +1,6 @@
 ---
 title: Russian Creme
-description: A silky, make-ahead dessert of sweetened cream and sour cream set with gelatin, chilled in wine glasses and topped with fresh fruit. From a newspaper clipping by Toni VanKirk.
+description: A silky, make-ahead dessert of sweetened cream and sour cream set with gelatin, chilled in wine glasses and topped with fresh fruit.
 category: Dessert
 prepMinutes: 15
 cookMinutes: 5
@@ -30,6 +30,4 @@ tips:
   - Berries or sliced strawberries look pretty on top and their tartness goes well with the rich cream.
 image: https://images.unsplash.com/photo-1787550275377-9f54a07c68c8
 imageAlt: "Creamy dessert in glasses topped with red berries"
-photoCredit: "Mustafa akın"
-photoCreditUrl: https://unsplash.com/@msaimakin
 ---

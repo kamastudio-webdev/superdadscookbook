@@ -8,9 +8,6 @@ cookMinutes: 60
 servings: 6 to 8 servings
 date: 2026-11-07
 tags: [casserole, pasta, chicken, comfort-food]
-adaptedFrom:
-  name: Food Network (Giada De Laurentiis)
-  url: https://www.foodnetwork.com/recipes/giada-de-laurentiis/chicken-tetrazzini-recipe-1943960
 ingredients:
   - 9 tablespoons butter, divided
   - 2 tablespoons olive oil, divided
@@ -48,6 +45,4 @@ tips:
   - The butter gets used a little at a time, so it helps to cut the 9 tablespoons into pats before you start.
 image: https://images.unsplash.com/photo-1620041631703-45ddcef3dae0
 imageAlt: Cheesy baked pasta in a casserole dish
-photoCredit: Carnivore Style
-photoCreditUrl: https://unsplash.com/@carnivorestyle
 ---

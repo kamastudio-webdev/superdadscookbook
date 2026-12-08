@@ -9,9 +9,6 @@ restLabel: Rest
 servings: 8 servings
 date: 2026-11-08
 tags: [beef, pork, comfort-food]
-adaptedFrom:
-  name: James Beard (via Cooks.com)
-  url: https://www.cooks.com/recipe/bg40p0xp/james-beard-meatloaf.html
 ingredients:
   - 2 pounds ground beef
   - 1 pound ground pork
@@ -38,6 +35,4 @@ tips:
   - Press the meat firmly when you shape it. A tightly packed loaf slices cleanly instead of crumbling.
 image: https://images.unsplash.com/photo-1705945021699-7374c3fd34cb
 imageAlt: "Sliced glazed meatloaf on a cutting board with rosemary"
-photoCredit: "Martinet Sinan"
-photoCreditUrl: https://unsplash.com/@foodfusionfrenzy
 ---

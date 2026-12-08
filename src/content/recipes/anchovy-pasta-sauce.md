@@ -1,6 +1,6 @@
 ---
 title: Anchovy Pasta Sauce
-description: A family favorite from an old copy of The Gourmet Cookbook. Garlic and anchovies melted into olive oil, simmered with tomato and basil, and spooned over pasta.
+description: A family favorite. Garlic and anchovies melted into olive oil, simmered with tomato and basil, and spooned over pasta.
 category: Basics
 cuisine: Italian
 prepMinutes: 5
@@ -29,6 +29,4 @@ tips:
   - Don't let the anchovies put you off. They melt away into the sauce and leave a rich, savory flavor rather than a fishy one. The kids in the family loved it.
 image: https://images.unsplash.com/photo-1673442635965-34f1b36d8944
 imageAlt: "Spaghetti with tomato sauce and basil on a white plate"
-photoCredit: "Sofia Ciravegna"
-photoCreditUrl: https://unsplash.com/@sociravegna
 ---

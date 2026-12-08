@@ -9,9 +9,6 @@ restLabel: Rest
 servings: 6 to 8 servings
 date: 2026-11-08
 tags: [pork, bbq, make-ahead]
-adaptedFrom:
-  name: The Kitchn
-  url: https://www.thekitchn.com/how-to-make-great-ribs-in-the-oven-cooking-lessons-from-the-kitchn-96973
 ingredients:
   - 4 to 5 pounds pork spare ribs or baby back ribs
   - ¼ cup Dijon mustard
@@ -30,6 +27,4 @@ tips:
   - The times above are for spare ribs. Baby back ribs are done about an hour sooner.
 image: https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0
 imageAlt: "A rack of barbecue ribs glazed with sauce"
-photoCredit: "Brian Wegman"
-photoCreditUrl: https://unsplash.com/@trytoscareme
 ---

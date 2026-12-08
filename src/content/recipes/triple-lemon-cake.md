@@ -7,9 +7,6 @@ cookMinutes: 35
 servings: 12 to 14 slices
 date: 2026-11-07
 tags: [baking, layer-cake, lemon, birthdays]
-adaptedFrom:
-  name: Life Love and Sugar
-  url: https://www.lifeloveandsugar.com/triple-lemon-cake/
 ingredients:
   - section: Cake
     items:
@@ -55,6 +52,4 @@ tips:
   - A long serrated knife makes it easiest to split the cakes into even layers.
 image: https://images.unsplash.com/photo-1728911296471-8c57f645a44e
 imageAlt: Lemon layer cake topped with lemon slices
-photoCredit: Perspective Studio
-photoCreditUrl: https://unsplash.com/@perspectievstudio
 ---

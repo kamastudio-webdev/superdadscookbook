@@ -1,15 +1,12 @@
 ---
 title: Skid Row Stroganoff
-description: Peg Bracken's famously easy ground-beef stroganoff, with onion, mushrooms, cream of chicken soup and sour cream spooned over noodles cooked in beef bouillon.
+description: An easy ground-beef stroganoff, with onion, mushrooms, cream of chicken soup and sour cream spooned over noodles cooked in beef bouillon.
 category: Dinner
 prepMinutes: 10
 cookMinutes: 30
 servings: 4 servings
 date: 2026-11-08
 tags: [beef, ground-beef, noodles, budget]
-adaptedFrom:
-  name: Peg Bracken, The I Hate to Cook Book (via Food.com)
-  url: https://www.food.com/recipe/skid-row-stroganoff-247292
 ingredients:
   - 8 ounces noodles, uncooked
   - 1 beef bouillon cube
@@ -35,6 +32,4 @@ tips:
   - Cooking the noodles in bouillon gives them a beefy flavor of their own, so don't skip the cube.
 image: https://images.unsplash.com/photo-1644592219048-5c070fd3c91c
 imageAlt: "Pasta in a creamy mushroom sauce on a white plate"
-photoCredit: "Correen"
-photoCreditUrl: https://unsplash.com/@correenwa03
 ---

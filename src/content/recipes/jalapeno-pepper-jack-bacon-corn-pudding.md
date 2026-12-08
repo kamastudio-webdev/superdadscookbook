@@ -9,9 +9,6 @@ restLabel: Rest
 servings: 6 to 8 servings (one 9 × 13-inch pan)
 date: 2026-11-26
 tags: [corn, thanksgiving, holiday, bacon, make-ahead]
-adaptedFrom:
-  name: Here's Your Bite
-  url: https://heresyourbite.substack.com/p/corn-pudding-the-savory-edition-5a3
 ingredients:
   - section: Base
     items:
@@ -47,7 +44,7 @@ steps:
   - Top with the saved bacon, the chives and a drizzle of hot honey. Serve warm.
 tips:
   - "Make it ahead: mix everything the day before, spread it in the greased dish, cover it and refrigerate overnight. Take it out 30 to 45 minutes before baking, and give it a few extra minutes in the oven if it's still cold in the middle."
-  - The creator's newer version of the recipe uses 12 ounces of bacon and 1½ cups of pepper jack instead of 1 pound and up to 2 cups. Either way works.
+  - For a lighter version, use 12 ounces of bacon and 1½ cups of pepper jack.
   - For more heat, add a pinch of cayenne to the batter, a splash of the juice from a jar of pickled jalapeños, or slices of fresh jalapeño on top before baking. For less, swap the green chiles for ¼ cup of chopped pickled jalapeños, which are milder.
   - For a smoky flavor, char the jalapeños in a hot, dry skillet before you chop them.
   - Mixing some sharp cheddar or Monterey Jack in with the pepper jack gives a creamier melt.
@@ -56,6 +53,4 @@ tips:
   - To reheat, cover with foil and warm at 300°F for 10 to 20 minutes. The foil keeps it from drying out.
 image: https://images.unsplash.com/photo-1790070374216-69e2d0bd51fe
 imageAlt: "Fresh and charred ears of corn in their husks"
-photoCredit: "Ahmed"
-photoCreditUrl: https://unsplash.com/@mutecevvil
 ---

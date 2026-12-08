@@ -8,9 +8,6 @@ servings: about 40 cookies
 featured: true
 date: 2026-11-06
 tags: [baking, double-batch, freezer-friendly]
-adaptedFrom:
-  name: In Fine Taste
-  url: https://infinetaste.com/blueberry-lemon-white-chocolate-chip-cookies/
 ingredients:
   - 1½ cups butter, at room temperature
   - 8 ounces cream cheese, at room temperature

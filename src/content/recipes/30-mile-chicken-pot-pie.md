@@ -1,6 +1,6 @@
 ---
 title: 30-Mile Chicken Pot Pie
-description: A restaurant-style chicken pot pie from St. Louis's Painted Giraffe, with poached chicken and vegetables in a creamy sauce, baked in individual bowls under puff pastry.
+description: A restaurant-style chicken pot pie with poached chicken and vegetables in a creamy sauce, baked in individual bowls under puff pastry.
 category: Dinner
 prepMinutes: 30
 cookMinutes: 60
@@ -9,9 +9,6 @@ restLabel: Cool
 servings: 6 servings
 date: 2026-11-08
 tags: [chicken, pot-pie, comfort-food]
-adaptedFrom:
-  name: Food Network (Chef Jerry Chollet, The Painted Giraffe)
-  url: https://www.foodnetwork.com/recipes/30-mile-pot-pie-recipe-1942654
 ingredients:
   - 6½ cups rich chicken stock or broth
   - 6 boneless, skinless chicken breasts (about 6 ounces each), diced
@@ -39,9 +36,7 @@ steps:
   - Let them cool for 5 to 10 minutes before serving. The filling stays very hot.
 tips:
   - Warm the cream before adding it so the sauce stays smooth.
-  - This is a chef's restaurant recipe, so the sauce is generous. Taste it before topping with pastry and add more salt if needed.
+  - The sauce is generous. Taste it before topping with pastry and add more salt if needed.
 image: https://images.unsplash.com/photo-1581986675622-41eccf27129d
 imageAlt: "Golden chicken pot pie in a skillet with a slice cut out"
-photoCredit: "David Foodphototasty"
-photoCreditUrl: https://unsplash.com/@phototastyfood
 ---

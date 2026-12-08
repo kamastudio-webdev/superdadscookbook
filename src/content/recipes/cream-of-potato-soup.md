@@ -1,6 +1,6 @@
 ---
 title: Cream of Potato Soup
-description: A simple family potato soup from the Joy of Cooking, with onions and celery softened in butter, simmered in chicken bouillon and thinned with half-and-half.
+description: A simple family potato soup, with onions and celery softened in butter, simmered in chicken bouillon and thinned with half-and-half.
 category: Dinner
 prepMinutes: 15
 cookMinutes: 35
@@ -27,6 +27,4 @@ tips:
   - Low-sodium broth lets you control the salt. Taste before adding any.
 image: https://images.unsplash.com/photo-1616501268826-ee9731c915d4
 imageAlt: "Bowl of creamy white soup with croutons and herbs"
-photoCredit: "Julia Kicova"
-photoCreditUrl: https://unsplash.com/@justjullietta
 ---

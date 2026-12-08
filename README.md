@@ -15,7 +15,7 @@ The recipe website at superdadscookbook.com, built with [Astro](https://astro.bu
 | `category` | One of: Breakfast, Lunch, Dinner, Sides, Breads, Snacks, Dessert, Drinks, Basics (Basics = mixes, sauces and seasonings) |
 | `prepMinutes` / `cookMinutes` | Numbers only, like `15` |
 | `restMinutes` / `restLabel` | Optional waiting time, like `720` and `Rise` for an overnight rise. It's added to the total time |
-| `adaptedFrom` | Optional. For recipes based on another website: `{ name: Allrecipes, url: https://... }`. Shows an "Adapted from" link |
+| `adaptedFrom` | Not used (Dec 7, 2026: recipes carry no outside credit). The site still supports it: `{ name, url }` shows an "Adapted from" link |
 | `servings` | Shown after "Makes", like `4 servings` or `12 muffins` |
 | `date` | The day you added it, like `2026-11-06` |
 | `tags` | Optional words in brackets, like `[kid-friendly, weeknight]` |
@@ -55,14 +55,11 @@ Any phone photo works, portrait or landscape. Before each build, `scripts/photos
 
 If a page starts showing photos at a new size, add that size to `src/lib/photo-sizes.mjs`. The build stops with a message if a size is missing.
 
-The starter recipes use free Unsplash photos. Those show a credit line under the photo, set with:
+Recipes without one of your own photos use a free Unsplash photo as a stand-in: put the full Unsplash address in `image`. Since Dec 7, 2026 the site shows no photo credits. (The site still supports `photoCredit` and `photoCreditUrl` for a credit line under the photo, but no recipe uses them.)
 
-```yaml
-photoCredit: Thomas Park
-photoCreditUrl: https://unsplash.com/@thomascpark
-```
+## Recipe wording
 
-When you swap in your own photo, delete those two lines.
+Each recipe is its ingredients and plain steps in our own words, with no outside credit. Don't copy anyone's description, story or tips; write the description and any tips fresh.
 
 ## Link one recipe to another
 

@@ -9,9 +9,6 @@ restLabel: Rest
 servings: About 24 pancakes (12 servings)
 date: 2026-11-07
 tags: [weekend, kid-friendly, vegetarian]
-adaptedFrom:
-  name: Allrecipes
-  url: https://www.allrecipes.com/recipe/162760/fluffy-pancakes/
 ingredients:
   - 2¼ cups milk
   - 6 tablespoons white vinegar
@@ -36,6 +33,4 @@ tips:
   - Keep finished pancakes warm on a baking sheet in a 200°F oven while you cook the rest.
 image: https://images.unsplash.com/photo-1612182062633-9ff3b3598e96
 imageAlt: Fluffy pancakes topped with berries
-photoCredit: Jaqueline Pelzer
-photoCreditUrl: https://unsplash.com/@jaqui123456
 ---

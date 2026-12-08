@@ -24,6 +24,4 @@ tips:
   - From the family recipe binder, where it's paired with Braised Pork Loin in Chianti.
 image: https://images.unsplash.com/photo-1633959639799-6d3f66e05710
 imageAlt: "Pan-fried potatoes with onions and herbs on a white plate"
-photoCredit: "Markus Winkler"
-photoCreditUrl: https://unsplash.com/@markuswinkler
 ---

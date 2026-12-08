@@ -26,6 +26,4 @@ steps:
   - Stir in milk or cream to taste.
 image: https://images.unsplash.com/photo-1683533698664-12ee473e8c9d
 imageAlt: Glasses of milky chai with toast
-photoCredit: Ananthan Chithiraikani
-photoCreditUrl: https://unsplash.com/@ananthan8110
 ---

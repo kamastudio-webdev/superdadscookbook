@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 8 servings
 date: 2026-11-08
 tags: [side-dish, no-cook, make-ahead, cookout]
-adaptedFrom:
-  name: Emeril Lagasse
-  url: https://www.emerils.com/125459/kicked-cole-slaw
 ingredients:
   - section: Dressing
     items:
@@ -44,6 +41,4 @@ tips:
   - Grate the onion on the small holes of a box grater so it melts into the dressing instead of leaving big raw bites.
 image: https://images.unsplash.com/photo-1537784969314-05a37106f68e
 imageAlt: "A bowl of shredded cabbage and carrot slaw"
-photoCredit: "Jonathan Farber"
-photoCreditUrl: https://unsplash.com/@farber
 ---

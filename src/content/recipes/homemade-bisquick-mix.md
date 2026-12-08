@@ -7,9 +7,6 @@ cookMinutes: 0
 servings: 1 cup
 date: 2026-11-07
 tags: [baking-mix, pantry, make-your-own]
-adaptedFrom:
-  name: Allrecipes
-  url: https://www.allrecipes.com/recipe/244311/bisquick-substitute/
 ingredients:
   - 1 cup all-purpose flour
   - 1½ teaspoons baking powder
@@ -24,6 +21,4 @@ tips:
   - Need more? The recipe doubles or triples easily. Because it has butter in it, keep any extra in a covered container in the fridge.
 image: https://images.unsplash.com/photo-1641301553499-9a0ff924fcb5
 imageAlt: Bowl of flour on a table
-photoCredit: Jasmin Ne
-photoCreditUrl: https://unsplash.com/@jasminnb
 ---

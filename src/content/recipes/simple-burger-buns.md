@@ -33,10 +33,8 @@ steps:
   - Bake for 10 to 12 minutes, until golden brown.
 tips:
   - Use hot tap water, not boiling. Mixed with the cold milk, it ends up just warm, which is what the yeast likes.
-  - This recipe comes from the Sunset Highway Farm bread class, where the same dough is used for both buns and stuffed burger pockets.
+  - The same dough also makes stuffed Burger Pockets.
   - Want bigger buns? The site's Hamburger Buns recipe makes about 6 large ones.
 image: https://images.unsplash.com/photo-1606171357732-9d47eb9c4540
 imageAlt: "A tray of golden homemade burger buns topped with sesame seeds"
-photoCredit: "Jonas Kakaroto"
-photoCreditUrl: https://unsplash.com/@jkakaroto
 ---

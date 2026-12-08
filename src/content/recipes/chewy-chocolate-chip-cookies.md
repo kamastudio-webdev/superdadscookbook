@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 20 cookies
 date: 2026-11-07
 tags: [cookies, baking, make-ahead]
-adaptedFrom:
-  name: Sally's Baking Addiction
-  url: https://sallysbakingaddiction.com/chewy-chocolate-chip-cookies/
 ingredients:
   - 2¼ cups (281 g) all-purpose flour, spooned into the cup and leveled
   - 1 teaspoon baking soda
@@ -37,6 +34,4 @@ tips:
   - Pull them out while the middles look a little underdone. They finish setting as they cool on the pan.
 image: https://images.unsplash.com/photo-1657418830273-40c19cfff4d7
 imageAlt: Chewy chocolate chip cookies
-photoCredit: James Trenda
-photoCreditUrl: https://unsplash.com/@trendagraphy
 ---

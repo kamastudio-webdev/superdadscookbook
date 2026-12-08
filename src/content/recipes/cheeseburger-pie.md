@@ -7,9 +7,6 @@ cookMinutes: 40
 servings: 12 servings
 date: 2026-11-07
 tags: [casserole, ground-beef, kid-friendly, crowd-pleaser]
-adaptedFrom:
-  name: Betty Crocker
-  url: https://www.bettycrocker.com/recipes/impossibly-easy-cheeseburger-pie-crowd-size/0f8ed077-9dc7-4f71-b12c-734c3dcd1b9f
 ingredients:
   - 1 pound lean ground beef (at least 80% lean)
   - 1½ cups chopped onion
@@ -30,6 +27,4 @@ tips:
   - One batch of our homemade Bisquick mix makes exactly the 1 cup this needs.
 image: https://images.unsplash.com/photo-1654780105295-9227206f11ec
 imageAlt: Golden cheesy casserole in a baking dish
-photoCredit: David Trinks
-photoCreditUrl: https://unsplash.com/@dtrinksrph
 ---

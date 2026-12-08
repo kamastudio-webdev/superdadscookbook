@@ -7,9 +7,6 @@ cookMinutes: 0
 servings: About 2½ cups
 date: 2026-11-07
 tags: [frosting, baking, birthdays]
-adaptedFrom:
-  name: Two Sisters Crafting
-  url: https://www.twosisterscrafting.com/buttercream-frosting/
 ingredients:
   - 1 cup (2 sticks) butter, slightly softened (salted butter works great)
   - 2 to 3 teaspoons vanilla extract
@@ -27,6 +24,4 @@ tips:
   - For more frosting, make a second batch rather than doubling this one. Most home mixers struggle with a double batch.
 image: https://images.unsplash.com/photo-1595450648353-d16bb38772c9
 imageAlt: Cupcake topped with a tall swirl of buttercream
-photoCredit: Natallia Nagorniak
-photoCreditUrl: https://unsplash.com/@shot_recp
 ---

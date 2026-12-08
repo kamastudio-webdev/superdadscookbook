@@ -9,9 +9,6 @@ servingsCount: 3
 date: 2026-11-08
 draft: true
 tags: [bbq, rub, seasoning, make-ahead, grilling]
-adaptedFrom:
-  name: Larry Wolfe
-  url: https://tvwbb.com/threads/original-wolfe-rub-users-questions-on-butts-and-bbs.3868
 ingredients:
   - section: Original rub
     items:
@@ -55,6 +52,6 @@ steps:
 tips:
   - The recipe calls for specific brands on purpose. You can swap in other brands, but the flavor will come out a little different.
   - Original is the sweetest of the three, Citrus adds lemon, orange and oregano, and Bold has more heat and texture from the dried garlic, onion and pepper flakes.
-  - Lemon and orange peel granules are dried citrus peel. The original recipe orders them from spicebarn.com.
+  - Lemon and orange peel granules are dried citrus peel. Look for them online if your store doesn't carry them.
   - Shake or stir the jar before each use, since the sugar and salt can settle.
 ---

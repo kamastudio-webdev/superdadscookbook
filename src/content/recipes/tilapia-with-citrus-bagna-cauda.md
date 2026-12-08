@@ -8,9 +8,6 @@ cookMinutes: 20
 servings: 6 servings
 date: 2026-11-08
 tags: [seafood, quick, weeknight]
-adaptedFrom:
-  name: Giada De Laurentiis, Food Network
-  url: https://www.foodnetwork.com/recipes/giada-de-laurentiis/tilapia-with-citrus-bagna-cauda-recipe-1915800
 ingredients:
   - section: Citrus bagna cauda
     items:
@@ -40,6 +37,4 @@ tips:
   - The anchovies melt away into the butter, so the sauce tastes rich and savory rather than fishy.
 image: https://images.unsplash.com/photo-1611507775040-6af3f6a18656
 imageAlt: "White fish fillet with rice and green vegetables"
-photoCredit: "David B Townsend"
-photoCreditUrl: https://unsplash.com/@dbtownsend
 ---

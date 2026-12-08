@@ -10,9 +10,6 @@ restLabel: Rise
 servings: 6 servings (2 stromboli)
 date: 2026-11-08
 tags: [pizza-night, kid-friendly, baking]
-adaptedFrom:
-  name: Emeril Lagasse, Food Network
-  url: https://www.foodnetwork.com/recipes/stromboli-3645388
 ingredients:
   - section: Pizza dough
     items:
@@ -56,6 +53,4 @@ tips:
   - Pinch the seams tightly so the cheese doesn't leak out in the oven.
 image: https://images.unsplash.com/photo-1753656681797-3234c89d6d4d
 imageAlt: "A golden baked stuffed bread on a wooden board"
-photoCredit: "bahareh moradian"
-photoCreditUrl: https://unsplash.com/@bahar_mr
 ---

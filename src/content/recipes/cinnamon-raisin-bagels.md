@@ -9,9 +9,6 @@ restLabel: Rise
 servings: 8 to 10 bagels
 date: 2026-11-07
 tags: [baking, bagels, breakfast, freezer-friendly]
-adaptedFrom:
-  name: Healthy Happy Life
-  url: https://healthyhappylife.com/cinnamon-raisin-bagels/
 ingredients:
   - section: Dough
     items:
@@ -48,6 +45,4 @@ tips:
   - To freeze, slice the bagels first so they can go straight from the freezer into the toaster.
 image: https://images.unsplash.com/photo-1612239050209-100ee4a306a4
 imageAlt: Bagel spread with cream cheese
-photoCredit: Lauren Grogan
-photoCreditUrl: https://unsplash.com/@laurengrogan
 ---

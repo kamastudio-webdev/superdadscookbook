@@ -29,6 +29,4 @@ tips:
   - Weighing the flour on a kitchen scale gives the most even loaf. If you use cups, spoon the flour into the cup and level it off instead of scooping.
 image: https://images.unsplash.com/photo-1592029780368-c1fff15bcfd5
 imageAlt: Sliced loaf of homemade white bread on a wooden cutting board
-photoCredit: Laura Ockel
-photoCreditUrl: https://unsplash.com/@viazavier
 ---

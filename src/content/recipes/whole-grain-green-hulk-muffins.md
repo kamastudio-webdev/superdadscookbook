@@ -7,9 +7,6 @@ cookMinutes: 18
 servings: 32 to 40 muffins
 date: 2026-11-07
 tags: [baking, muffins, whole-grain, kid-friendly, make-ahead]
-adaptedFrom:
-  name: Mel's Kitchen Cafe
-  url: https://www.melskitchencafe.com/healthy-green-hulk-muffins/
 ingredients:
   - 710 g white whole wheat flour (about 5 cups)
   - 4 teaspoons baking powder
@@ -36,6 +33,4 @@ tips:
   - These freeze well. Cool them completely, then pack them in gallon freezer bags for quick breakfasts.
 image: https://images.unsplash.com/photo-1584652767823-b5316a7928fb
 imageAlt: Green muffins with chocolate chips on a cooling rack
-photoCredit: Julie Johnson
-photoCreditUrl: https://unsplash.com/@julielaird
 ---

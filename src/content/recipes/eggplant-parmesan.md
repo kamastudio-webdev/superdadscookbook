@@ -10,9 +10,6 @@ restLabel: Rest
 servings: 8 servings
 date: 2026-11-08
 tags: [casserole, meatless, comfort-food]
-adaptedFrom:
-  name: Tyler Florence, Food Network
-  url: https://www.foodnetwork.com/recipes/tyler-florence/eggplant-parmesan-recipe-1942882
 ingredients:
   - section: Spicy tomato sauce
     items:
@@ -63,6 +60,4 @@ tips:
   - This makes a big, heavy pan. Use your deepest baking dish, or a roasting pan, and set it on a baking sheet to catch drips.
 image: https://images.unsplash.com/photo-1562785620-d85f43a50f83
 imageAlt: "Baked eggplant with tomato sauce, cheese and basil"
-photoCredit: "jordi pujadas"
-photoCreditUrl: https://unsplash.com/@jordipbu
 ---

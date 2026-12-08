@@ -9,9 +9,6 @@ restLabel: Steep
 servings: 1 mug (12 ounces)
 date: 2026-11-07
 tags: [tea, copycat, cold-and-flu]
-adaptedFrom:
-  name: An Affair from the Heart
-  url: https://anaffairfromtheheart.com/copycat-starbucks-medicine-ball-recipe/
 ingredients:
   - ¾ cup water
   - ¾ cup lemonade (Simply Light works well)
@@ -29,6 +26,4 @@ tips:
   - "No Teavana tea? Use one bag each of Bigelow Mint Medley, Celestial Seasonings Country Peach Passion and Celestial Seasonings Vitamin C Shine instead."
 image: https://images.unsplash.com/photo-1615484477112-677decb29c57
 imageAlt: Cup of hot tea with a slice of lemon
-photoCredit: Mockup Graphics
-photoCreditUrl: https://unsplash.com/@mockupgraphics
 ---

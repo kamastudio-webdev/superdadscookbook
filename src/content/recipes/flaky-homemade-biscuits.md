@@ -7,9 +7,6 @@ cookMinutes: 12
 servings: 6 biscuits
 date: 2026-11-06
 tags: [breakfast, side-dish, vegetarian]
-adaptedFrom:
-  name: Sugar Spun Run
-  url: https://sugarspunrun.com/easy-homemade-biscuits/
 ingredients:
   - 2 cups all-purpose flour
   - 1 tablespoon baking powder
@@ -30,6 +27,4 @@ tips:
   - Press the cutter straight down. Twisting it seals the edges, and the biscuits won't rise as tall.
 image: https://images.unsplash.com/photo-1641523054009-5ac7d97c3eda
 imageAlt: Bowl of golden homemade biscuits
-photoCredit: Ray Shrewsberry
-photoCreditUrl: https://unsplash.com/@ray12119
 ---

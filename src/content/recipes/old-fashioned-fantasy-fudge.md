@@ -8,9 +8,6 @@ servings: about 48 squares (3 pounds)
 servingsCount: 48
 date: 2026-11-06
 tags: [holidays, gifts, no-bake]
-adaptedFrom:
-  name: Allrecipes
-  url: https://www.allrecipes.com/recipe/228782/the-original-fantasy-fudge/
 ingredients:
   - 3 cups white sugar
   - ¾ cup margarine
@@ -30,6 +27,4 @@ tips:
   - Don't cut the 5-minute boil short. That's what makes the fudge set up firm.
 image: https://images.unsplash.com/photo-1673551490793-7ed65066173a
 imageAlt: Stack of chocolate fudge squares on a white plate
-photoCredit: American Heritage Chocolate
-photoCreditUrl: https://unsplash.com/@americanheritagechocolate
 ---

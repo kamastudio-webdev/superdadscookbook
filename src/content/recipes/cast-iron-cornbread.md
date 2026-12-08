@@ -24,6 +24,4 @@ steps:
   - Bake for 20 to 25 minutes, until golden and a toothpick in the center comes out clean.
 image: https://images.unsplash.com/photo-1723321113703-40f2f309a024
 imageAlt: Golden cornbread baking in a round pan in the oven
-photoCredit: David Trinks
-photoCreditUrl: https://unsplash.com/@dtrinksrph
 ---

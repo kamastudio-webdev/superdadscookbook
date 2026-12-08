@@ -41,6 +41,4 @@ tips:
   - Don't open the oven before morning. The cookies finish drying in the leftover heat.
 image: https://images.unsplash.com/photo-1775409774922-3cc5b31e55fc
 imageAlt: "White meringue cookies beside a cup of coffee"
-photoCredit: "Gennady Zakharin"
-photoCreditUrl: https://unsplash.com/@gennady107
 ---

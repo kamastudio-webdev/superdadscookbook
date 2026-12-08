@@ -7,9 +7,6 @@ cookMinutes: 20
 servings: 24 muffins
 date: 2026-11-07
 tags: [kid-friendly, make-ahead, freezer-friendly, lunchbox]
-adaptedFrom:
-  name: Yummy Toddler Food
-  url: https://www.yummytoddlerfood.com/super-green-banana-spinach-muffins/
 ingredients:
   - 2 cups sliced ripe banana, about 300 g (4 small or 2 medium-large bananas)
   - 4 cups baby spinach, lightly packed, about 120 g
@@ -38,6 +35,4 @@ tips:
   - Keep the muffins in the fridge, or freeze them and pull out a few at a time.
 image: https://images.unsplash.com/photo-1568369143307-508cfe8a2942
 imageAlt: Muffins on a leaf-shaped plate
-photoCredit: Yulia Khlebnikova
-photoCreditUrl: https://unsplash.com/@khlebnikovayulia
 ---

@@ -7,9 +7,6 @@ cookMinutes: 40
 servings: 4 to 6 servings
 date: 2026-11-08
 tags: [soup, chicken, comfort-food]
-adaptedFrom:
-  name: Food Network Kitchen
-  url: https://www.foodnetwork.com/recipes/food-network-kitchen/cream-of-chicken-soup-recipe-2011701
 ingredients:
   - ½ cup (1 stick) unsalted butter
   - 1 medium Spanish onion, chopped
@@ -38,6 +35,4 @@ tips:
   - Leftover roast chicken or a store-bought rotisserie chicken works well for the diced chicken.
 image: https://images.unsplash.com/photo-1616501268013-9a0ed08d2cbb
 imageAlt: "Bowl of smooth, creamy soup on a marble counter"
-photoCredit: "Julia Kicova"
-photoCreditUrl: https://unsplash.com/@justjullietta
 ---

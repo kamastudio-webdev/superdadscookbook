@@ -9,9 +9,6 @@ restLabel: Chill
 servings: 8 servings
 date: 2026-11-08
 tags: [pie, chocolate, peanut-butter, make-ahead]
-adaptedFrom:
-  name: Food Network (Ree Drummond)
-  url: https://www.foodnetwork.com/recipes/ree-drummond/chocolate-peanut-butter-pie-recipe-2125370
 ingredients:
   - section: Crust
     items:
@@ -35,6 +32,4 @@ tips:
   - Keep leftovers covered in the fridge.
 image: https://images.unsplash.com/photo-1762388371133-c8f5da20e6ec
 imageAlt: "Chocolate cream pies with a drizzled topping on a table"
-photoCredit: "Elijah Crouch"
-photoCreditUrl: https://unsplash.com/@elijahbcrouch
 ---

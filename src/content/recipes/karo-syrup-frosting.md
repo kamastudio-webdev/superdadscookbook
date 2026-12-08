@@ -7,9 +7,6 @@ cookMinutes: 0
 servings: 1 batch (frosts a 9 x 13-inch cake or a 9-inch layer cake)
 date: 2026-11-08
 tags: [frosting, no-cook, cake]
-adaptedFrom:
-  name: RecipeLion
-  url: https://recipelion.com/Icing-Recipes/KARO-SYRUP-FROSTING
 ingredients:
   - 2 egg whites, at room temperature
   - ¼ teaspoon cream of tartar
@@ -29,6 +26,4 @@ tips:
   - The egg whites aren't cooked. If you're serving young kids, older folks or anyone pregnant, use pasteurized egg whites from a carton.
 image: https://images.unsplash.com/photo-1692623615620-b48b8dba0fc8
 imageAlt: "A white frosted cake topped with cherries"
-photoCredit: "Paulina Kaminska"
-photoCreditUrl: https://unsplash.com/@paulinaka
 ---

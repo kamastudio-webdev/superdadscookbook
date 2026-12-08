@@ -24,6 +24,4 @@ steps:
   - Split each biscuit and fill it with sausage and cheese, plus egg if you made it. There's one more biscuit than sausage, so one biscuit gets just cheese and egg for whoever skips the sausage.
 image: https://images.unsplash.com/photo-1608847570180-1df280af3b59
 imageAlt: Breakfast sandwich with sausage, egg and cheese
-photoCredit: Steven Cordes
-photoCreditUrl: https://unsplash.com/@steven3466
 ---

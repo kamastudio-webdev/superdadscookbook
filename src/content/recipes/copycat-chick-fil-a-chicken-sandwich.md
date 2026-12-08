@@ -9,9 +9,6 @@ restLabel: Marinate
 servings: 8 sandwiches
 date: 2026-11-07
 tags: [fried, copycat, kid-friendly, sandwiches]
-adaptedFrom:
-  name: Tastes Better From Scratch
-  url: https://tastesbetterfromscratch.com/chick-fil-a-crispy-chicken-sandwich-copycat/
 ingredients:
   - section: Chicken
     items:
@@ -58,6 +55,4 @@ tips:
   - Extra sauce makes a great dip for fries or chicken nuggets.
 image: https://images.unsplash.com/photo-1703219342329-fce8488cf443
 imageAlt: Crispy fried chicken sandwich on a toasted bun
-photoCredit: Hybrid Storytellers
-photoCreditUrl: https://unsplash.com/@hybridstorytellers
 ---

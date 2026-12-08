@@ -27,6 +27,4 @@ tips:
   - Patting the seafood dry first helps the batter stick.
 image: https://images.unsplash.com/photo-1579208030886-b937da0925dc
 imageAlt: "Beer-battered fish and fries"
-photoCredit: "Meelan Bawjee"
-photoCreditUrl: https://unsplash.com/@milodude
 ---

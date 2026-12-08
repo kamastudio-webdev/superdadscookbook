@@ -1,6 +1,6 @@
 ---
 title: Mama Stamberg's Cranberry Relish
-description: NPR's famous Thanksgiving relish. Raw cranberries and onion ground with sugar, sour cream and horseradish, then frozen ahead for a sweet, tangy, bright pink side.
+description: Raw cranberries and onion ground with sugar, sour cream and horseradish, then frozen ahead for a sweet, tangy, bright pink Thanksgiving side.
 category: Sides
 prepMinutes: 10
 cookMinutes: 0
@@ -9,9 +9,6 @@ restLabel: Freeze, then thaw
 servings: 1½ pints (about 3 cups)
 date: 2026-11-08
 tags: [thanksgiving, holiday, make-ahead, no-cook]
-adaptedFrom:
-  name: NPR
-  url: https://www.npr.org/2006/11/23/4176014/mama-stambergs-cranberry-relish-recipe
 ingredients:
   - 2 cups raw cranberries, rinsed
   - 1 small onion, peeled
@@ -28,6 +25,4 @@ tips:
   - Make it the week before the holiday. It's one less thing to do on the big day.
 image: https://images.unsplash.com/photo-1662645984204-23c564ec301b
 imageAlt: "Bright red cranberry relish in a glass with fresh berries"
-photoCredit: "Elena Leya"
-photoCreditUrl: https://unsplash.com/@foodistika
 ---

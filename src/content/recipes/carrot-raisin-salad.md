@@ -7,9 +7,6 @@ cookMinutes: 0
 servings: 2 to 3 servings
 date: 2026-11-08
 tags: [side-dish, no-cook, salad]
-adaptedFrom:
-  name: Ina Garten, Food Network
-  url: https://www.foodnetwork.com/recipes/barefoot-carrot-salad-recipe-1937776
 ingredients:
   - ⅓ cup golden raisins
   - 1 lb carrots, peeled
@@ -30,6 +27,4 @@ tips:
   - The lemon juice keeps the carrots bright and balances the sweet dressing, so don't skip it.
 image: https://images.unsplash.com/photo-1641919055844-9e622d21cf7c
 imageAlt: "Shredded carrot salad in a bowl"
-photoCredit: "Collab Media"
-photoCreditUrl: https://unsplash.com/@collab_media
 ---
